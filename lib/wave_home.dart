@@ -76,7 +76,7 @@ class WaveHomePage extends StatelessWidget {
               ],
             ),
             Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16),
+              padding: const EdgeInsets.symmetric(horizontal: 16),//commentaire
               child: GridView.count(
                 shrinkWrap: true,
                 crossAxisCount: 4,
