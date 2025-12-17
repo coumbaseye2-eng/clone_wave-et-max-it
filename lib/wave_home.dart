@@ -76,9 +76,9 @@ class WaveHomePage extends StatelessWidget {
               ],
             ),
             Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16),//commentaire
+              padding: const EdgeInsets.symmetric(horizontal: 16),
               child: GridView.count(
-                shrinkWrap: true,
+                shrinkWrap: true,// permet de ramener les icones à la ligne suivante
                 crossAxisCount: 4,
                 physics: const NeverScrollableScrollPhysics(),
                 children: [
